@@ -6,10 +6,12 @@ return {
 	build = function()
 		require("blink.cmp").build():pwait()
 	end,
+	---@module 'blink.cmp'
+	---@type blink.cmp.Config
 	opts = {
 		keymap = { preset = "default" },
 		completion = { documentation = { auto_show = false } },
-		sources = { default = { "lsp", "path", "buffer" } },
+		sources = { default = { "lsp", "path", "snippets", "buffer", "cmdline" } },
 		fuzzy = { implementation = "rust" },
 	},
 }

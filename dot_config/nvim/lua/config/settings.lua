@@ -1,26 +1,44 @@
-vim.o.tabstop = 2
-vim.o.softtabstop = 2
-vim.o.shiftwidth = 2
-vim.o.expandtab = true
-vim.o.smartindent = true
-vim.o.swapfile = false
-vim.o.guicursor = "a:block"
-vim.o.hlsearch = true
-vim.o.incsearch = true
-vim.o.errorbells = false
-vim.o.scrolloff = 10
-vim.o.backup = false
-vim.o.termguicolors = true
-vim.o.hidden = true
-vim.o.undodir = vim.fn.stdpath("config") .. "/undodir"
-vim.o.undofile = true
-vim.o.updatetime = 250
-vim.o.timeout = true
-vim.o.timeoutlen = 300
-vim.o.showmode = false
-vim.o.completeopt = "menuone,noselect,preview"
-vim.o.cmdheight = 2
-vim.wo.number = true
-vim.wo.relativenumber = true
-vim.wo.signcolumn = "yes"
-vim.wo.wrap = false
+vim.opt.nu = true
+vim.opt.relativenumber = true
+
+vim.opt.tabstop = 4
+vim.opt.softtabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.expandtab = true
+
+vim.opt.wrap = false
+vim.opt.smartindent = true
+vim.opt.inccommand = "split"
+
+vim.opt.splitbelow = true
+vim.opt.splitright = true
+
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+vim.opt.laststatus = 3
+
+vim.opt.swapfile = false
+vim.opt.backup = false
+vim.opt.undodir = vim.fn.stdpath("data") .. "/undodir"
+vim.opt.undofile = true
+
+vim.opt.guicursor = ""
+vim.opt.scrolloff = 8
+vim.opt.signcolumn = "yes"
+vim.o.cmdheight = 0
+vim.opt.termguicolors = true
+
+vim.opt.completeopt = "menuone,noselect,fuzzy,nosort"
+vim.opt.shortmess:append("c")
+
+vim.diagnostic.config({
+	virtual_text = false,
+	signs = {
+		text = {
+			[vim.diagnostic.severity.ERROR] = "󰅚 ",
+			[vim.diagnostic.severity.WARN] = "󰀪 ",
+			[vim.diagnostic.severity.HINT] = "󰌶 ",
+			[vim.diagnostic.severity.INFO] = "  ",
+		},
+	},
+})

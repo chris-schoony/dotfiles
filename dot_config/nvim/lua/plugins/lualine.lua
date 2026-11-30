@@ -9,7 +9,7 @@ return {
 				},
 			},
 			lualine_x = {},
-			lualine_y = {},
+			lualine_y = { "lsp_status" },
 			lualine_z = { "filetype" },
 		},
 		options = {
