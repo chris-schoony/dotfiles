@@ -131,5 +131,12 @@ return {
 			end,
 			desc = "LSP Workspace Symbols",
 		},
+		{
+			"<leader>sd",
+			function()
+				Snacks.picker.diagnostics()
+			end,
+			desc = "Search Diagnostics",
+		},
 	},
 }
