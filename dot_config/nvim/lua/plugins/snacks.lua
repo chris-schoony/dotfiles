@@ -138,5 +138,19 @@ return {
 			end,
 			desc = "Search Diagnostics",
 		},
+		{
+			"<leader>sM",
+			function()
+				Snacks.picker.man()
+			end,
+			desc = "Search Man Pages",
+		},
+		{
+			"<leader>sm",
+			function()
+				Snacks.picker.man({ pattern = vim.fn.expand("<cword>") })
+			end,
+			desc = "Search Current Word in Man Pages",
+		},
 	},
 }
